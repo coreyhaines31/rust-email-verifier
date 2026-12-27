@@ -8,6 +8,7 @@ pub mod address;
 pub mod disposable;
 pub mod dns;
 pub mod netio;
+pub mod render;
 pub mod resolver;
 pub mod smtp;
 pub mod verify;
