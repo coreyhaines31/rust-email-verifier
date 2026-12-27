@@ -9,6 +9,7 @@ pub mod disposable;
 pub mod dns;
 pub mod netio;
 pub mod resolver;
+pub mod smtp;
 
 /// `N` bytes from the operating system's random source.
 pub(crate) fn random_bytes<const N: usize>() -> [u8; N] {
