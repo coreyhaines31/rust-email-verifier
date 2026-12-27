@@ -8,3 +8,12 @@ pub mod address;
 pub mod disposable;
 pub mod dns;
 pub mod netio;
+pub mod resolver;
+
+/// `N` bytes from the operating system's random source.
+pub(crate) fn random_bytes<const N: usize>() -> [u8; N] {
+    use ring::rand::{SecureRandom, SystemRandom};
+    let mut out = [0u8; N];
+    SystemRandom::new().fill(&mut out).expect("the system random source works");
+    out
+}
