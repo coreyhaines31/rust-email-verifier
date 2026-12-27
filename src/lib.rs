@@ -5,6 +5,7 @@
 //! The `email-verifier` binary is a thin wrapper around [`cli::run`].
 
 pub mod address;
+pub mod cli;
 pub mod disposable;
 pub mod dns;
 pub mod netio;
