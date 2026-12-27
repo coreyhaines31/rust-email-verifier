@@ -6,3 +6,4 @@
 
 pub mod address;
 pub mod disposable;
+pub mod dns;
